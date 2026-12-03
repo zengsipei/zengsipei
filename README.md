@@ -24,16 +24,16 @@
 ### ⚡ 最近动态
 
 <!--START_SECTION:activity-->
-1. 🔀 Merged PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-2. 🔀 Opened PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-3. ⭐ Starred [vercel-labs/ui](https://github.com/vercel-labs/ui)
-4. 🎉 Created branch in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+1. ⭐ Starred [atuizz/posewear](https://github.com/atuizz/posewear)
+2. 🔀 Merged PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+3. 🔀 Opened PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+4. ⭐ Starred [vercel-labs/ui](https://github.com/vercel-labs/ui)
 5. 🎉 Created branch in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-6. ⭐ Starred [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
-7. 🔀 Merged PR [#3](https://github.com/zengsipei/z-workflow/pull/3) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-8. 🔀 Opened PR [#3](https://github.com/zengsipei/z-workflow/pull/3) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-9. ⭐ Starred [Rimagination/h3lite](https://github.com/Rimagination/h3lite)
-10. 🔒 Closed issue [#1](https://github.com/zengsipei/quiet-space/issues/1) in [zengsipei/quiet-space](https://github.com/zengsipei/quiet-space)
+6. 🎉 Created branch in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+7. ⭐ Starred [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
+8. 🔀 Merged PR [#3](https://github.com/zengsipei/z-workflow/pull/3) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+9. 🔀 Opened PR [#3](https://github.com/zengsipei/z-workflow/pull/3) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+10. ⭐ Starred [Rimagination/h3lite](https://github.com/Rimagination/h3lite)
 <!--END_SECTION:activity-->
 
 ---
