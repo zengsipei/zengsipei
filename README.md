@@ -24,16 +24,16 @@
 ### ⚡ 最近动态
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory)
-2. ⭐ Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)
-3. ⭐ Starred [atuizz/posewear](https://github.com/atuizz/posewear)
-4. 🔀 Merged PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-5. 🔀 Opened PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-6. ⭐ Starred [vercel-labs/ui](https://github.com/vercel-labs/ui)
-7. 🎉 Created branch in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+1. ⭐ Starred [getpaseo/paseo](https://github.com/getpaseo/paseo)
+2. ⭐ Starred [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory)
+3. ⭐ Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)
+4. ⭐ Starred [atuizz/posewear](https://github.com/atuizz/posewear)
+5. 🔀 Merged PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+6. 🔀 Opened PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+7. ⭐ Starred [vercel-labs/ui](https://github.com/vercel-labs/ui)
 8. 🎉 Created branch in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-9. ⭐ Starred [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
-10. 🔀 Merged PR [#3](https://github.com/zengsipei/z-workflow/pull/3) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+9. 🎉 Created branch in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+10. ⭐ Starred [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)
 <!--END_SECTION:activity-->
 
 ---
