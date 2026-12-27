@@ -24,16 +24,16 @@
 ### ⚡ 最近动态
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [EricTechPro/super-board](https://github.com/EricTechPro/super-board)
-2. ⭐ Starred [trycua/cua](https://github.com/trycua/cua)
-3. ⭐ Starred [thtbee/nectarlink](https://github.com/thtbee/nectarlink)
-4. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
-5. ⭐ Starred [getpaseo/paseo](https://github.com/getpaseo/paseo)
-6. ⭐ Starred [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory)
-7. ⭐ Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)
-8. ⭐ Starred [atuizz/posewear](https://github.com/atuizz/posewear)
-9. 🔀 Merged PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
-10. 🔀 Opened PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
+1. ⭐ Starred [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
+2. ⭐ Starred [EricTechPro/super-board](https://github.com/EricTechPro/super-board)
+3. ⭐ Starred [trycua/cua](https://github.com/trycua/cua)
+4. ⭐ Starred [thtbee/nectarlink](https://github.com/thtbee/nectarlink)
+5. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+6. ⭐ Starred [getpaseo/paseo](https://github.com/getpaseo/paseo)
+7. ⭐ Starred [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory)
+8. ⭐ Starred [tailscale/tailcat](https://github.com/tailscale/tailcat)
+9. ⭐ Starred [atuizz/posewear](https://github.com/atuizz/posewear)
+10. 🔀 Merged PR [#4](https://github.com/zengsipei/z-workflow/pull/4) in [zengsipei/z-workflow](https://github.com/zengsipei/z-workflow)
 <!--END_SECTION:activity-->
 
 ---
