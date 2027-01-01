@@ -24,16 +24,16 @@
 ### ⚡ 最近动态
 
 <!--START_SECTION:activity-->
-1. ⭐ Starred [Koimsurai/Arke](https://github.com/Koimsurai/Arke)
-2. ⭐ Starred [pithings/unkernel](https://github.com/pithings/unkernel)
-3. ⭐ Starred [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc)
-4. ⭐ Starred [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
-5. ⭐ Starred [EricTechPro/super-board](https://github.com/EricTechPro/super-board)
-6. ⭐ Starred [trycua/cua](https://github.com/trycua/cua)
-7. ⭐ Starred [thtbee/nectarlink](https://github.com/thtbee/nectarlink)
-8. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
-9. ⭐ Starred [getpaseo/paseo](https://github.com/getpaseo/paseo)
-10. ⭐ Starred [oxmumu3/dot-memory](https://github.com/oxmumu3/dot-memory)
+1. ⭐ Starred [optiscaler/OptiScaler](https://github.com/optiscaler/OptiScaler)
+2. ⭐ Starred [Koimsurai/Arke](https://github.com/Koimsurai/Arke)
+3. ⭐ Starred [pithings/unkernel](https://github.com/pithings/unkernel)
+4. ⭐ Starred [DEEIX-AI/Winc](https://github.com/DEEIX-AI/Winc)
+5. ⭐ Starred [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
+6. ⭐ Starred [EricTechPro/super-board](https://github.com/EricTechPro/super-board)
+7. ⭐ Starred [trycua/cua](https://github.com/trycua/cua)
+8. ⭐ Starred [thtbee/nectarlink](https://github.com/thtbee/nectarlink)
+9. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+10. ⭐ Starred [getpaseo/paseo](https://github.com/getpaseo/paseo)
 <!--END_SECTION:activity-->
 
 ---
