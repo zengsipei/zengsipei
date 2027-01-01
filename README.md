@@ -31,7 +31,7 @@
 5. ⭐ Starred [T-Auto/dsh-ops](https://github.com/T-Auto/dsh-ops)
 6. ⭐ Starred [EricTechPro/super-board](https://github.com/EricTechPro/super-board)
 7. ⭐ Starred [trycua/cua](https://github.com/trycua/cua)
-8. ⭐ Starred [thtbee/nectarlink](https://github.com/thtbee/nectarlink)
+8. ⭐ Starred [offhive/nectarlink](https://github.com/offhive/nectarlink)
 9. ⭐ Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
 10. ⭐ Starred [getpaseo/paseo](https://github.com/getpaseo/paseo)
 <!--END_SECTION:activity-->
